@@ -69,3 +69,9 @@
     - Majority of Serious Strikes do not expire. The following expire after a 10 month period: 25 & 28. The following expire after a 20 month period: 29 & 30. Up to 1 per period.
     - Staff normal strikes are forgiven once every 8 months. Staff serious strikes do not expire.
     - Any expiration periods may be increased if strikes are consistently received for additional instances of breaking the same rule.
+
+## Strike Dormancy
+
+- Staff and serious strikes that are not forgiven normally are eligible to become dormant in the event of 'good behavior.' A dormant strike remains on a player's disciplinary record but is excluded from active strike totals. For example, if a staff position prohibits players with serious strikes from applying, a dormant serious strike will not disqualify the player from applying. If an additional serious strike is given, the original dormant strike will still count towards progression. 
+- In order to fulfill 'good behavior,' the player must have no additional normal or serious strikes in a 5 full season period after the original strike. 
+- If the player accrues 3 active minor strikes (including 35s), 2 active normal strikes (including 47s) or a serious strike, the dormant strike is restored.
